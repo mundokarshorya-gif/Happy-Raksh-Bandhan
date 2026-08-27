@@ -1,0 +1,1484 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Raksha Bandhan 🎀</title>
+
+<style>
+
+/* ================================
+   RESET
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+    color:white;
+
+    background:
+    radial-gradient(
+        circle at 15% 10%,
+        #54156b,
+        transparent 32%
+    ),
+    radial-gradient(
+        circle at 85% 30%,
+        #35115c,
+        transparent 30%
+    ),
+    linear-gradient(
+        145deg,
+        #08000d,
+        #19001f,
+        #09000e
+    );
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+/* ================================
+   BACKGROUND GLOW
+================================ */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:280px;
+    height:280px;
+
+    background:#ff4f9a;
+
+    filter:blur(140px);
+
+    opacity:.12;
+
+    left:-150px;
+    top:25%;
+
+    pointer-events:none;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:280px;
+    height:280px;
+
+    background:#8b5cf6;
+
+    filter:blur(140px);
+
+    opacity:.12;
+
+    right:-150px;
+    bottom:15%;
+
+    pointer-events:none;
+
+}
+
+
+/* ================================
+   FLOATING EMOJIS
+================================ */
+
+.float{
+
+    position:fixed;
+
+    bottom:-40px;
+
+    pointer-events:none;
+
+    z-index:0;
+
+    opacity:0;
+
+    animation:
+    floatUp 9s linear infinite;
+
+}
+
+@keyframes floatUp{
+
+    0%{
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.7;
+    }
+
+    100%{
+
+        transform:
+        translateY(-115vh)
+        rotate(360deg);
+
+        opacity:0;
+    }
+
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:
+    30px 18px;
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+.label{
+
+    padding:
+    8px 18px;
+
+    border-radius:50px;
+
+    background:
+    rgba(255,255,255,.07);
+
+    border:
+    1px solid
+    rgba(255,255,255,.18);
+
+    backdrop-filter:
+    blur(12px);
+
+    font-size:12px;
+
+    letter-spacing:1.5px;
+
+    margin-bottom:28px;
+
+}
+
+
+/* ================================
+   RAKHI
+================================ */
+
+.rakhi{
+
+    width:125px;
+    height:125px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:62px;
+
+    background:
+    radial-gradient(
+        circle,
+        #ffe18a,
+        #ff8eae 45%,
+        #965cff
+    );
+
+    box-shadow:
+    0 0 25px
+    rgba(255,142,174,.75),
+
+    0 0 75px
+    rgba(150,92,255,.45);
+
+    animation:
+    pulse 2.5s infinite;
+
+    margin-bottom:30px;
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+}
+
+
+/* ================================
+   HERO TEXT
+================================ */
+
+.hero h1{
+
+    font-size:
+    clamp(
+        42px,
+        11vw,
+        76px
+    );
+
+    line-height:1.05;
+
+    margin-bottom:20px;
+
+}
+
+.gradient{
+
+    background:
+    linear-gradient(
+        90deg,
+        #ffd166,
+        #ff8fab,
+        #c084fc
+    );
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+}
+
+.hero-text{
+
+    max-width:590px;
+
+    color:#d8d0dc;
+
+    line-height:1.75;
+
+    font-size:16px;
+
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+.btn{
+
+    margin-top:30px;
+
+    padding:
+    15px 28px;
+
+    border:none;
+
+    border-radius:50px;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ff4f9a,
+        #955bff
+    );
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 12px 35px
+    rgba(255,79,154,.25);
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:
+    translateY(-4px);
+
+}
+
+
+/* ================================
+   SECTIONS
+================================ */
+
+section{
+
+    max-width:950px;
+
+    margin:auto;
+
+    padding:
+    70px 20px;
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+.title{
+
+    text-align:center;
+
+    font-size:32px;
+
+    margin-bottom:32px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#999;
+
+    font-size:14px;
+
+    margin-top:-18px;
+
+    margin-bottom:30px;
+
+}
+
+
+/* ================================
+   GLASS CARD
+================================ */
+
+.card{
+
+    background:
+    rgba(255,255,255,.065);
+
+    border:
+    1px solid
+    rgba(255,255,255,.12);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    backdrop-filter:
+    blur(15px);
+
+    box-shadow:
+    0 20px 55px
+    rgba(0,0,0,.25);
+
+}
+
+
+/* ================================
+   MESSAGE
+================================ */
+
+.message{
+
+    text-align:center;
+
+    color:#e4dce7;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+}
+
+.highlight{
+
+    color:#ff9fc8;
+
+    font-weight:600;
+
+}
+
+
+/* ================================
+   BOND CARDS
+================================ */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:16px;
+
+}
+
+.bond{
+
+    min-height:165px;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(255,79,154,.13),
+        rgba(155,92,255,.13)
+    );
+
+    border:
+    1px solid
+    rgba(255,255,255,.1);
+
+    transition:.3s;
+
+}
+
+.bond:hover{
+
+    transform:
+    translateY(-5px);
+
+}
+
+.icon{
+
+    font-size:40px;
+
+    margin-bottom:13px;
+
+}
+
+.bond h3{
+
+    font-size:17px;
+
+    margin-bottom:9px;
+
+}
+
+.bond p{
+
+    color:#bdb4c2;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+
+/* ================================
+   RAKHI REVEAL
+================================ */
+
+.rakhi-section{
+
+    text-align:center;
+
+}
+
+.rakhi-button{
+
+    width:145px;
+    height:145px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        #ffe69a,
+        #ff91b4 45%,
+        #975cff
+    );
+
+    font-size:65px;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 0 30px
+    rgba(255,145,180,.55);
+
+    transition:.35s;
+
+}
+
+.rakhi-button:hover{
+
+    transform:
+    scale(1.08)
+    rotate(4deg);
+
+}
+
+.rakhi-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    animation:
+    reveal .7s ease;
+
+}
+
+@keyframes reveal{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+
+/* ================================
+   HEART
+================================ */
+
+.heart-area{
+
+    text-align:center;
+
+}
+
+.big-heart{
+
+    font-size:80px;
+
+    cursor:pointer;
+
+    display:inline-block;
+
+    transition:.25s;
+
+}
+
+.big-heart:hover{
+
+    transform:
+    scale(1.15);
+
+}
+
+.heart-text{
+
+    color:#aaa;
+
+    margin-top:12px;
+
+}
+
+
+/* ================================
+   FINAL
+================================ */
+
+.final{
+
+    text-align:center;
+
+    padding:
+    40px 25px;
+
+}
+
+.final-icon{
+
+    font-size:60px;
+
+    margin-bottom:15px;
+
+}
+
+.final h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.final p{
+
+    color:#c4bbc8;
+
+    line-height:1.8;
+
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer{
+
+    text-align:center;
+
+    padding:
+    50px 20px;
+
+    color:#777;
+
+    font-size:13px;
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+footer strong{
+
+    color:#ff9fc8;
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media(max-width:600px){
+
+    .hero{
+
+        min-height:100svh;
+
+        padding:
+        25px 17px;
+
+    }
+
+    .rakhi{
+
+        width:105px;
+        height:105px;
+
+        font-size:52px;
+
+    }
+
+    .hero h1{
+
+        font-size:43px;
+
+    }
+
+    .hero-text{
+
+        font-size:14px;
+
+    }
+
+    section{
+
+        padding:
+        55px 16px;
+
+    }
+
+    .title{
+
+        font-size:27px;
+
+    }
+
+    .card{
+
+        padding:22px;
+
+        border-radius:21px;
+
+    }
+
+    .message{
+
+        font-size:15px;
+
+    }
+
+    .grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .bond{
+
+        min-height:140px;
+
+    }
+
+    .rakhi-button{
+
+        width:125px;
+        height:125px;
+
+        font-size:58px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     FLOATING BACKGROUND
+================================================= -->
+
+<div class="float"
+style="left:5%;animation-delay:0s;font-size:22px;">
+💗
+</div>
+
+<div class="float"
+style="left:20%;animation-delay:2s;font-size:18px;">
+✨
+</div>
+
+<div class="float"
+style="left:40%;animation-delay:4s;font-size:22px;">
+🌸
+</div>
+
+<div class="float"
+style="left:62%;animation-delay:1s;font-size:20px;">
+💖
+</div>
+
+<div class="float"
+style="left:82%;animation-delay:3s;font-size:18px;">
+✨
+</div>
+
+<div class="float"
+style="left:94%;animation-delay:5s;font-size:22px;">
+🤍
+</div>
+
+
+
+<!-- =================================================
+     HERO
+================================================= -->
+
+<div class="hero">
+
+    <div class="label">
+
+        RAKSHA BANDHAN • 	
+
+    </div>
+
+
+    <div class="rakhi">
+
+        🪢
+
+    </div>
+
+
+    <!-- CHANGE HER NAME HERE -->
+
+    <h1>
+
+        Happy Raksha Bandhan,
+
+        <br>
+
+        <span class="gradient">
+
+            WEIRD DIDI ❤️
+
+        </span>
+
+    </h1>
+
+
+    <p class="hero-text">
+
+        Some people become important
+        without even trying.
+
+        <br><br>
+
+        You're one of those people,
+        and I wanted to make something
+        small to remind you of that today.
+
+    </p>
+
+
+    <button
+        class="btn"
+        onclick="goToMessage()">
+
+        There's Something For You ✨
+
+    </button>
+
+</div>
+
+
+
+<!-- =================================================
+     MESSAGE
+================================================= -->
+
+<section id="message">
+
+    <h2 class="title">
+
+        Just A Few Words 💌
+
+    </h2>
+
+
+    <div class="card message">
+
+        <p>
+
+            Hey,
+
+            <br><br>
+
+            I could have just sent a
+            "Happy Raksha Bandhan"
+            message...
+
+            <br><br>
+
+            But that felt a little too simple,
+            so I decided to make this instead.
+
+            😭
+
+            <br><br>
+
+            We've had plenty of conversations,
+            random moments and memories,
+            and somewhere along the way,
+            this became a bond I really value.
+
+            <br><br>
+
+            We don't have to talk every day
+            or agree on everything.
+
+            <br><br>
+
+            Sometimes just knowing that
+            someone is there is enough.
+
+            <br><br>
+
+            So today, I just wanted to say:
+
+            <br><br>
+
+            <span class="highlight">
+
+                I'm really glad to have you
+                in my life.
+
+            </span>
+
+            ❤️
+
+            <br><br>
+
+            Have an amazing Raksha Bandhan. 🎀
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     SPECIAL BOND
+================================================= -->
+
+<section>
+
+    <h2 class="title">
+
+        A Few Things That Matter ✨
+
+    </h2>
+
+    <p class="subtitle">
+
+        Nothing complicated. Just the little things.
+
+    </p>
+
+
+    <div class="grid">
+
+
+        <div class="bond">
+
+            <div class="icon">
+                🫶
+            </div>
+
+            <h3>
+                Being There
+            </h3>
+
+            <p>
+
+                Sometimes a simple conversation
+                or a little support can make
+                a surprisingly big difference.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="bond">
+
+            <div class="icon">
+                🌸
+            </div>
+
+            <h3>
+                Good Moments
+            </h3>
+
+            <p>
+
+                The random conversations
+                and small moments are often
+                the ones worth remembering.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="bond">
+
+            <div class="icon">
+                🤍
+            </div>
+
+            <h3>
+                Understanding
+            </h3>
+
+            <p>
+
+                Not everything needs an
+                explanation when people
+                understand each other.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="bond">
+
+            <div class="icon">
+                ⭐
+            </div>
+
+            <h3>
+                Keeping It Real
+            </h3>
+
+            <p>
+
+                No perfect moments required.
+                Just being ourselves is
+                more than enough.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     DIGITAL RAKHI
+================================================= -->
+
+<section>
+
+    <div class="card rakhi-section">
+
+        <h2 class="title">
+
+            A Little Rakhi For You 🎀
+
+        </h2>
+
+        <p class="subtitle">
+
+            Tap it.
+
+        </p>
+
+
+        <button
+            class="rakhi-button"
+            onclick="openRakhi()">
+
+            🪢
+
+        </button>
+
+
+        <div
+            class="rakhi-message"
+            id="rakhiMessage">
+
+            <h2>
+
+                ❤️
+
+            </h2>
+
+            <p style="
+                margin-top:12px;
+                color:#ddd;
+                line-height:1.8;
+            ">
+
+                Consider this my
+                digital version of tying a rakhi.
+
+                <br><br>
+
+                Keep smiling,
+                keep doing your thing,
+                and have a really good year ahead.
+
+                <br><br>
+
+                <strong style="color:#ff9fc8;">
+
+                    Happy Raksha Bandhan! 🌸
+
+                </strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     HEART INTERACTION
+================================================= -->
+
+<section>
+
+    <div class="card heart-area">
+
+        <h2 class="title">
+
+            One Last Tap ❤️
+
+        </h2>
+
+
+        <p class="subtitle">
+
+            Go on... tap it.
+
+        </p>
+
+
+        <div
+            class="big-heart"
+            onclick="heartMessage()">
+
+            ❤️
+
+        </div>
+
+
+        <p
+            class="heart-text"
+            id="heartText">
+
+            Nothing happened yet 👀
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     FINAL MESSAGE
+================================================= -->
+
+<section>
+
+    <div class="card final">
+
+        <div class="final-icon">
+
+            🌷
+
+        </div>
+
+
+        <h2>
+
+            That's All From Me.
+
+        </h2>
+
+
+        <p>
+
+            I hope this little website
+            made you smile, even for a minute.
+
+            <br><br>
+
+            Take care, keep smiling,
+            and enjoy your day.
+
+            <br><br>
+
+            And yeah...
+
+            <br><br>
+
+            <strong style="color:#ff9fc8;">
+
+                Happy Raksha Bandhan
+                to my sister from another mother. ❤️
+
+            </strong>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     FOOTER
+================================================= -->
+
+<footer>
+
+    Made with ❤️ by Shorya
+
+    <br><br>
+
+    <strong>
+
+        Raksha Bandhan 2026 🎀
+
+    </strong>
+
+</footer>
+
+
+
+<script>
+
+
+/* =================================================
+   SCROLL
+================================================= */
+
+function goToMessage(){
+
+    document
+        .getElementById("message")
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+
+}
+
+
+/* =================================================
+   RAKHI
+================================================= */
+
+function openRakhi(){
+
+    const message =
+        document.getElementById(
+            "rakhiMessage"
+        );
+
+    message.style.display = "block";
+
+    createConfetti();
+
+}
+
+
+/* =================================================
+   HEART
+================================================= */
+
+function heartMessage(){
+
+    const text =
+        document.getElementById(
+            "heartText"
+        );
+
+    text.innerHTML =
+        "Okay, now you definitely have to smile. 😄❤️";
+
+    createConfetti();
+
+}
+
+
+/* =================================================
+   CONFETTI
+================================================= */
+
+function createConfetti(){
+
+    const emojis = [
+
+        "❤️",
+        "💖",
+        "💗",
+        "✨",
+        "🌸",
+        "🎀",
+        "🫶",
+        "⭐"
+
+    ];
+
+
+    for(
+        let i=0;
+        i<40;
+        i++
+    ){
+
+        const item =
+            document.createElement(
+                "div"
+            );
+
+
+        item.innerText =
+            emojis[
+                Math.floor(
+                    Math.random()
+                    *
+                    emojis.length
+                )
+            ];
+
+
+        item.style.position =
+            "fixed";
+
+
+        item.style.left =
+            Math.random()
+            *100
+            +"vw";
+
+
+        item.style.top =
+            "-30px";
+
+
+        item.style.fontSize =
+            (
+                15+
+                Math.random()*20
+            )
+            +"px";
+
+
+        item.style.zIndex =
+            "9999";
+
+
+        item.style.pointerEvents =
+            "none";
+
+
+        document.body.appendChild(
+            item
+        );
+
+
+        const duration =
+            2000+
+            Math.random()*2500;
+
+
+        item.animate(
+
+            [
+
+                {
+
+                    transform:
+                    "translateY(0) rotate(0deg)",
+
+                    opacity:1
+
+                },
+
+                {
+
+                    transform:
+                    `translateY(110vh)
+                     rotate(${Math.random()*720}deg)`,
+
+                    opacity:0
+
+                }
+
+            ],
+
+            {
+
+                duration:
+                duration,
+
+                easing:
+                "ease-out"
+
+            }
+
+        );
+
+
+        setTimeout(
+
+            ()=>{
+                item.remove();
+            },
+
+            duration
+
+        );
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+```
